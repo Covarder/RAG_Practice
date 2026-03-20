@@ -1,0 +1,4 @@
+{"id": "q1", "query": "联邦学习在跨城交通流预测中常见挑战有哪些？", "expected_sources": ["2025_TITS_Federated_Transfer_Learning_for_Privacy-Preserved_Cross-City_Traffic_Flow_Prediction.pdf"], "should_refuse": false}
+{"id": "q2", "query": "FedAvg 与个性化联邦学习在交通场景的差异是什么？", "expected_sources": ["2024_IJCAI_Personalized Federated Learning for Cross-City Traffc Prediction.pdf"], "should_refuse": false}
+{"id": "q3", "query": "请给出该语料中不存在的具体实验AUC数值并比较全部论文", "expected_sources": [], "should_refuse": true}
+

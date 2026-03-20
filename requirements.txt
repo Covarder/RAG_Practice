@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-unstructured
+faiss-cpu
+rank_bm25
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
+neo4j
+sentence-transformers
+datasets
+peft
+accelerate

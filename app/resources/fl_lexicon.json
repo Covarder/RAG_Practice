@@ -1,0 +1,32 @@
+{
+  "aliases": {
+    "fl": "federated learning",
+    "pfl": "personalized federated learning",
+    "fedavg": "federated averaging",
+    "fedprox": "federated proximal",
+    "dp": "differential privacy",
+    "its": "intelligent transportation systems"
+  },
+  "cn_expansions": {
+    "联邦": "联邦学习",
+    "个性化联邦": "个性化联邦学习",
+    "跨城预测": "跨城交通预测",
+    "异构": "非独立同分布与系统异构"
+  },
+  "domain_terms": [
+    "federated learning",
+    "personalized federated learning",
+    "federated averaging",
+    "federated proximal",
+    "non-iid",
+    "system heterogeneity",
+    "client drift",
+    "communication efficiency",
+    "privacy budget",
+    "secure aggregation",
+    "cross-city traffic prediction",
+    "traffic flow forecasting",
+    "domain shift"
+  ]
+}
+
